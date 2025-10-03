@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    },
+    "ContentBuilder0": {
+      "commandName": "Project",
+      "commandLineArgs": "-t 0be6d42b-c278-44e6-888e-ba122840d690 -p 397296f6-20dd-45cd-8459-250db2725140 -a 4f69e9e5-5935-48aa-ad8b-81ccf14c72de -c \"Y5TX1C-38V5HJ\""
+    }
+  }
+}

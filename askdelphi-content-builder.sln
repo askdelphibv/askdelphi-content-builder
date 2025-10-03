@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "askdelphi-content-builder", "askdelphi-content-builder\askdelphi-content-builder.csproj", "{EC9858A4-921E-0C61-8FDF-4B0C540E5486}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AskDelphi.Content.API", "AskDelphi.Content.API\AskDelphi.Content.API.csproj", "{B00F11B9-96B5-401F-A212-387EC0A613FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AskDelphi.Editing.API.DTO", "AskDelphiEditingAPI\AskDelphi.Editing.API.DTO.csproj", "{CB84401D-65D9-4B90-8CD6-723404CAD299}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documentation", "Documentation", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC9858A4-921E-0C61-8FDF-4B0C540E5486}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC9858A4-921E-0C61-8FDF-4B0C540E5486}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC9858A4-921E-0C61-8FDF-4B0C540E5486}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC9858A4-921E-0C61-8FDF-4B0C540E5486}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B00F11B9-96B5-401F-A212-387EC0A613FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B00F11B9-96B5-401F-A212-387EC0A613FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B00F11B9-96B5-401F-A212-387EC0A613FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B00F11B9-96B5-401F-A212-387EC0A613FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB84401D-65D9-4B90-8CD6-723404CAD299}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB84401D-65D9-4B90-8CD6-723404CAD299}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB84401D-65D9-4B90-8CD6-723404CAD299}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB84401D-65D9-4B90-8CD6-723404CAD299}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {39D817CB-4658-4AD2-8A76-894CC2BC2F86}
+	EndGlobalSection
+EndGlobal

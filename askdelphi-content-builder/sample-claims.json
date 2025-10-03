@@ -1,0 +1,8 @@
+{
+  "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "SAM-PLE-EXA-MPL-ECO-M01",
+  "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "Sam Ple",
+  "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "sam.ple@example.com",
+  "https://tempuri.org/askdelphi/editor2/fullname": "Sam Ple",
+  "https://tempuri.org/askdelphi/editor2/upn": "SAM-PLE-EXA-MPL-ECO-M01",
+  "https://tempuri.org/askdelphi/editor2/email": "sam.ple@example.com"
+}
